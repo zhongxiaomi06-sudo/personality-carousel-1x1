@@ -1,0 +1,159 @@
+{
+  "status": "all_approved",
+  "model": "gpt-image-2.5-sunburst",
+  "api": "https://api.aizzz.xyz/v1/images/generations",
+  "requested_size": "1024x1024",
+  "format": "PNG",
+  "count": 12,
+  "regen": [
+    "02-buoyancy",
+    "08-buddy",
+    "12-lightning"
+  ],
+  "items": [
+    {
+      "id": "01-gravity",
+      "name": "重力系",
+      "verdict": "通过",
+      "note": "饭团+旧瓷碗+海苔围裙居中，暖白淡红底，无字",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 1457607,
+      "path": "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\_approved\\01-gravity.png"
+    },
+    {
+      "id": "02-buoyancy",
+      "name": "浮力系",
+      "verdict": "通过",
+      "note": "重生后：汤勺浮浅汤面呈小船感，无深碗堆料",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 1193573,
+      "path": "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\_approved\\02-buoyancy.png"
+    },
+    {
+      "id": "03-radio",
+      "name": "电波系",
+      "verdict": "通过",
+      "note": "筷架番茄土豆+顶迷你饭团，天线调频感可读",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 1398723,
+      "path": "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\_approved\\03-radio.png"
+    },
+    {
+      "id": "04-deepsea",
+      "name": "深海系",
+      "verdict": "通过",
+      "note": "贝壳碗温粥+合盖，安静留白足",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 1321223,
+      "path": "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\_approved\\04-deepsea.png"
+    },
+    {
+      "id": "05-moonlight",
+      "name": "月光系",
+      "verdict": "通过",
+      "note": "砂锅柔蒸汽+匙与餐巾，安慰感成立",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 1574476,
+      "path": "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\_approved\\05-moonlight.png"
+    },
+    {
+      "id": "06-sober",
+      "name": "清醒系",
+      "verdict": "通过",
+      "note": "半杯奶+咬一口面包，分量松弛",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 1440267,
+      "path": "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\_approved\\06-sober.png"
+    },
+    {
+      "id": "07-guardian",
+      "name": "守护系",
+      "verdict": "通过",
+      "note": "大碗近小空碗、笑脸与热汤，守护动作清楚",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 1450400,
+      "path": "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\_approved\\07-guardian.png"
+    },
+    {
+      "id": "08-buddy",
+      "name": "搭子系",
+      "verdict": "通过",
+      "note": "重生去人手；筷夹胖饺+两蘸料碟",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 1391121,
+      "path": "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\_approved\\08-buddy.png"
+    },
+    {
+      "id": "09-explore",
+      "name": "探险系",
+      "verdict": "通过",
+      "note": "背包饭团+卷饼丸子小笼，好奇探险可读",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 1598944,
+      "path": "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\_approved\\09-explore.png"
+    },
+    {
+      "id": "10-order",
+      "name": "秩序系",
+      "verdict": "通过",
+      "note": "分隔盘分区整齐+汤杯，秩序妥帖",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 1616866,
+      "path": "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\_approved\\10-order.png"
+    },
+    {
+      "id": "11-appetite",
+      "name": "饭张力系",
+      "verdict": "通过",
+      "note": "开盖酥饭虾仁+蒸汽彩带，开锅亮眼",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 1692938,
+      "path": "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\_approved\\11-appetite.png"
+    },
+    {
+      "id": "12-lightning",
+      "name": "闪电系",
+      "verdict": "通过",
+      "note": "重生为真便当盒+短速度线，非火箭机体",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 1340629,
+      "path": "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\_approved\\12-lightning.png"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+﻿[
+    {
+        "id":  "01-gravity",
+        "ok":  true,
+        "zhLen":  49,
+        "path":  "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\01-gravity.png",
+        "error":  null
+    },
+    {
+        "id":  "02-buoyancy",
+        "ok":  true,
+        "zhLen":  47,
+        "path":  "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\02-buoyancy.png",
+        "error":  null
+    },
+    {
+        "id":  "03-radio",
+        "ok":  true,
+        "zhLen":  52,
+        "path":  "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\03-radio.png",
+        "error":  null
+    },
+    {
+        "id":  "04-deepsea",
+        "ok":  true,
+        "zhLen":  45,
+        "path":  "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\04-deepsea.png",
+        "error":  null
+    },
+    {
+        "id":  "05-moonlight",
+        "ok":  true,
+        "zhLen":  46,
+        "path":  "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\05-moonlight.png",
+        "error":  null
+    },
+    {
+        "id":  "06-sober",
+        "ok":  true,
+        "zhLen":  43,
+        "path":  "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\06-sober.png",
+        "error":  null
+    },
+    {
+        "id":  "07-guardian",
+        "ok":  true,
+        "zhLen":  47,
+        "path":  "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\07-guardian.png",
+        "error":  null
+    },
+    {
+        "id":  "08-buddy",
+        "ok":  true,
+        "zhLen":  47,
+        "path":  "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\08-buddy.png",
+        "error":  null
+    },
+    {
+        "id":  "09-explore",
+        "ok":  true,
+        "zhLen":  48,
+        "path":  "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\09-explore.png",
+        "error":  null
+    },
+    {
+        "id":  "10-order",
+        "ok":  true,
+        "zhLen":  44,
+        "path":  "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\10-order.png",
+        "error":  null
+    },
+    {
+        "id":  "11-appetite",
+        "ok":  true,
+        "zhLen":  54,
+        "path":  "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\11-appetite.png",
+        "error":  null
+    },
+    {
+        "id":  "12-lightning",
+        "ok":  true,
+        "zhLen":  52,
+        "path":  "C:\\Users\\18868\\Downloads\\personality-carousel-1x1\\12-lightning.png",
+        "error":  null
+    }
+]
